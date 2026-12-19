@@ -1,0 +1,81 @@
+.container {
+    border:1px solid black;
+    border-radius: 10px;
+    background-color:rgb(5, 5, 41);
+    color: white;
+    padding: 100px;
+    font-family: Arial, sans-serif;
+    margin: 10px;
+   
+}
+.box{
+    background-color:white;
+    border-radius: 10px;
+    color: black;
+    font-family: Arial, sans-serif;
+    display: flex;
+    border: 1px solid white;
+    flex-direction: row;
+    margin:auto;
+    background-color:snow;
+    margin:10px;
+    
+}
+.quote{
+    border-right: 1px solid whitesmoke;
+    padding:100px;
+    padding-top: 110px;
+    padding-bottom:110px;
+    border-radius: 10px;
+    background-color:whitesmoke;
+    padding-right: 150px;
+    margin-right: 130px;
+    font-size: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+.summary{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    justify-content: right;
+    padding-top: 110px;
+    padding-bottom:110px;
+}
+.box2{
+    border: 1px solid rgb(242, 228, 228);
+    border-radius: 10px;
+    padding: 30px;
+    margin:10px;
+    background-color:whitesmoke;
+}
+.coursework{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.cs{
+    border: 1px solid black;
+    padding: 30px;
+    padding-right: 70px;
+    padding-left: 70px;
+    margin:10px;
+    background-color: white;
+    
+}
+.math{
+    border: 1px solid black;
+    padding: 30px; 
+    padding-right: 100px;
+    padding-left: 100px;
+     margin:10px;
+     background-color: white;
+}
+.hardware{
+    border: 1px solid black;
+    padding: 30px;
+    padding-right: 100px;
+    padding-left: 100px;
+     margin:10px;
+     background-color: white;
+}
